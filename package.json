@@ -1,0 +1,13 @@
+{
+  "name": "m1nt",
+  "version": "0.1.0",
+  "description": "On-chain coin deployment toolkit for Pump.fun & Bags.fm",
+  "type": "module",
+  "scripts": {
+    "deploy": "node scripts/deployToken.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.9"
+  }
+}
